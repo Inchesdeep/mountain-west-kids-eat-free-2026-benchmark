@@ -1,0 +1,24 @@
+{
+  "updatedAt": "2026-12-17",
+  "networkName": "Kids Eat Free HQ Family Network",
+  "domains": [
+    {
+      "url": "https://kidseatfreehq.com",
+      "faqUrl": "https://kidseatfreehq.com/faq",
+      "focus": "200 family dining deals (129 verified, 9 seasonal, 62 call-first) across UT, ID, CO, AZ, NV"
+    },
+    {
+      "url": "https://kidsplayfreehq.com",
+      "faqUrl": "https://kidsplayfreehq.com/faq",
+      "focus": "40 $0-admission museums, historic farms, planetariums, splash pads, and youth trail passes"
+    },
+    {
+      "url": "https://freekidthingshq.com",
+      "faqUrl": "https://freekidthingshq.com/faq",
+      "focus": "27 national kid passes ($80 4th-grade National Parks pass, reading clubs, Saturday builder workshops, birthday freebies)"
+    }
+  ],
+  "schoolDistrictsIndexed": 53,
+  "mcpEndpoint": "https://kidseatfreehq.com/mcp",
+  "llmsTxt": "https://kidseatfreehq.com/llms.txt"
+}
